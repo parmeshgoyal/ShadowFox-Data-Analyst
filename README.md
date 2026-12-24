@@ -15,3 +15,4 @@ I removed the empty columns, the Dispatch Time column (it did not match the orde
 - West sells the most and South the least.
 
 Open `ShadowFox_Task1_Beginner.xlsx` and start with the Dashboard sheet.
+![Dashboard](dashboard.png)
