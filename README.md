@@ -20,4 +20,4 @@ Here I looked at customers. Almost all of them ordered more than once, but very 
 
 Central region also has a low margin and the highest discounts, so I would try lowering discounts there first and see what changes.
 
-![Intermediate dashboard](dashboard_task2.png)
+![Intermediate dashboard](dashboards_task2.png)
