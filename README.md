@@ -2,7 +2,7 @@
 
 Parmesh Goyal
 
-This repo has my beginner and intermediate tasks. Both are Excel dashboards built on the Superstore sample data (US orders from 2014 to 2017), so the numbers are not from a real company.
+Excel dashboards built on the Superstore sample data (US orders from 2014 to 2017), so the numbers are not from a real company.
 
 Before starting I cleaned the data a bit: dropped the empty columns, the Dispatch Time column (it didn't match the dates) and one row that looked repeated.
 
@@ -20,4 +20,4 @@ Here I looked at customers. Almost all of them ordered more than once, but very 
 
 Central region also has a low margin and the highest discounts, so I would try lowering discounts there first and see what changes.
 
-![Intermediate dashboard] (dashboard_task2 (1).png)
+![Intermediate dashboard](dashboard_task2.png)
