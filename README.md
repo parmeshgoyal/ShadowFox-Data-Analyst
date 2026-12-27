@@ -14,6 +14,6 @@ I removed the empty columns, the Dispatch Time column (it did not match the orde
 - Tables, Bookcases and Supplies are in loss.
 - West sells the most and South the least.
 
-Open `ShadowFox_Task1_Beginner.xlsx` and start with the Dashboard sheet.
+Open ShadowFox.Beginner.xlsx and start with the Dashboard sheet.
 
 ![Dashboard](dashboard_task1.png)
