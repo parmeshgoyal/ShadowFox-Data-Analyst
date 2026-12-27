@@ -1,19 +1,23 @@
-# Retail Sales Dashboard (ShadowFox Beginner Task)
+# ShadowFox Data Analyst Internship
 
-By Parmesh Goyal
+Parmesh Goyal
 
-For this task I made a sales dashboard in Excel using the Superstore sample data (US orders, 2014-2017). It is practice data, not from a real company.
+This repo has my beginner and intermediate tasks. Both are Excel dashboards built on the Superstore sample data (US orders from 2014 to 2017), so the numbers are not from a real company.
 
-## What I did
-I removed the empty columns, the Dispatch Time column (it did not match the order and ship dates) and one line that looked like a duplicate. I also fixed the postal codes and added Year, Month and Order Count columns. Then I used SUM and SUMIFS formulas to build the dashboard.
+Before starting I cleaned the data a bit: dropped the empty columns, the Dispatch Time column (it didn't match the dates) and one row that looked repeated.
 
-## What I found
-- Total sales are $2.30M and profit is $286K (12.5% margin) from 5,009 orders.
-- Sep, Nov and Dec are the busiest months.
-- Furniture sells well but has only a 2.5% margin.
-- Tables, Bookcases and Supplies are in loss.
-- West sells the most and South the least.
+## Beginner task
+File: `ShadowFox.Beginner.xlsx`
 
-Open ShadowFox.Beginner.xlsx and start with the Dashboard sheet.
+Sales come to about $2.30M with $286K profit. The thing I noticed most was Furniture: it sells well but hardly makes any profit (2.5%). Tables, Bookcases and Supplies are actually losing money.
 
-![Dashboard](dashboard_task1.png)
+![Beginner dashboard](dashboard_task1.png)
+
+## Intermediate task
+File: `ShadowFox_Task2_Intermediate.xlsx`
+
+Here I looked at customers. Almost all of them ordered more than once, but very few new ones joined in 2017. The top 20% bring in nearly half the sales.
+
+Central region also has a low margin and the highest discounts, so I would try lowering discounts there first and see what changes.
+
+![Intermediate dashboard](dashboard_task2(1).png)
